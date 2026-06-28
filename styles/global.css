@@ -1,0 +1,23 @@
+:root {
+  --font-primary: "Open Sans", sans-serif;
+
+  --color-primary: #2563eb;
+  --color-secondary: #1e293b;
+  --color-background: #ffffff;
+  --color-surface: #f8fafc;
+  --color-card: #f1f5f9;
+  --color-text: #333333;
+  --color-text-muted: #64748b;
+  --color-border: #e2e8f0;
+  --color-border-error: #ef4444;
+  --color-box-error: 0 0 0 3px rgba(239, 68, 68, 0.12);
+
+  --color-hero-bg: #0f172a;
+  --color-hero-text: #f1f5f9;
+}
+
+body {
+  font-family: var(--font-primary);
+  background: var(--color-background);
+  color: var(--color-text);
+}

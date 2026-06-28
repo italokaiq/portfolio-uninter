@@ -1,0 +1,11 @@
+.campo-erro {
+  border-color: var(--color-border-error);
+  box-shadow: var(--color-box-error);
+}
+
+.mensagem-erro {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--color-border-error);
+  margin-top: 4px;
+}

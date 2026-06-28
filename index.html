@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <title>Portfólio — Italo Kaiq</title>
+  </head>
+  <body>
+    <header class="header">
+      <div class="header-container">
+        <p class="logo">Italo <span class="logo-span">Kaiq</span></p>
+
+        <nav aria-label="Navegação principal">
+          <ul class="menu">
+            <li><a href="#sobre-mim">Sobre Mim</a></li>
+            <li><a href="#formacao">Formação</a></li>
+            <li><a href="#portfolio">Portfólio</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero" aria-label="Apresentação">
+        <div class="hero-content">
+          <span class="hero-eyebrow">Desenvolvedor Full Stack</span>
+          <h1 class="hero-title">
+            Italo <span class="hero-title-span">Kaiq</span>
+          </h1>
+          <p class="hero-sub">
+            Transformando ideias em código limpo e interfaces que fazem sentido.
+          </p>
+          <a href="#contato" class="hero-cta">Entrar em contato</a>
+        </div>
+      </section>
+
+      <section id="sobre-mim">
+        <h2>Sobre Mim</h2>
+        <p>
+          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Omnis
+          voluptate ipsa fugiat quam nemo blanditiis nobis perspiciatis, esse
+          quos cum veritatis eveniet aut amet assumenda eius magnam, repellendus
+          non corrupti. Provident, eveniet consectetur? Doloremque beatae
+          excepturi, neque et eum recusandae voluptatum natus odit dolorum sint
+          provident autem ullam quibusdam inventore aspernatur? Dignissimos
+          distinctio tempora nam minima corrupti maxime error eaque? Quasi
+          accusamus eos obcaecati, magni ratione officia quidem quam hic
+          repellendus vitae veritatis aperiam numquam temporibus possimus ad nam
+          unde quae minima tempora laborum voluptates ducimus nobis, nihil
+          dolores.
+        </p>
+      </section>
+
+      <section id="formacao" class="section-alt">
+        <h2>Formação</h2>
+        <p>
+          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Repudiandae
+          distinctio recusandae quam vero reprehenderit facilis laborum nobis
+          nemo quidem unde praesentium, deleniti quae ex voluptates, esse quas
+          nostrum error vitae! Assumenda, quisquam beatae? Eaque aperiam quidem
+          porro consequatur! Laudantium assumenda recusandae adipisci aut dicta
+          magnam ducimus at quasi neque, temporibus quod nulla similique animi
+          ea eos quis, consectetur odio quas.
+        </p>
+      </section>
+
+      <section id="portfolio">
+        <h2>Portfólio</h2>
+        <div class="grid-portfolio">
+          <article class="card">
+            <img src="./images/JavaScript.webp" alt="projeto javascript" />
+            <div class="card-content">
+              <h3>Projeto Javascript</h3>
+              <p>Projeto realizado na linguagem de javascript</p>
+              <a href="#">Ver Projeto</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="./images/Java.png" alt="projeto java" />
+            <div class="card-content">
+              <h3>Projeto Java</h3>
+              <p>Projeto realizado na linguagem de Java</p>
+              <a href="#">Ver Projeto</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="./images/Python.jpg" alt="projeto python" />
+            <div class="card-content">
+              <h3>Projeto Python</h3>
+              <p>Projeto realizado na linguagem de Python</p>
+              <a href="#">Ver Projeto</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="./images/Typescript.png" alt="projeto typescript" />
+            <div class="card-content">
+              <h3>Projeto Typescript</h3>
+              <p>Projeto realizado na linguagem de Typescript</p>
+              <a href="#">Ver Projeto</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section
+        id="contato"
+        class="section-alt"
+        aria-labelledby="titulo-contato"
+      >
+        <h2 id="titulo-contato">Contato</h2>
+
+        <div class="contato-grid">
+          <address class="contato-info">
+            <p class="contato-intro">
+              Quer conversar sobre um projeto ou oportunidade? Chame!
+            </p>
+
+            <ul class="contato-links">
+              <li>
+                <a href="mailto:italo@email.com">
+                  <span class="contato-icon" aria-hidden="true">✉</span>
+                  italo@email.com
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://github.com/italokaiq"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span class="contato-icon" aria-hidden="true">⌥</span>
+                  github.com/italokaiq
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://linkedin.com/in/italokaiq"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span class="contato-icon" aria-hidden="true">in</span>
+                  linkedin.com/in/italokaiq
+                </a>
+              </li>
+            </ul>
+          </address>
+          <form class="contato-form" action="#" method="post" novalidate>
+            <div class="form-group">
+              <label for="nome">Nome</label>
+              <input
+                id="nome"
+                type="text"
+                name="nome"
+                placeholder="Seu nome completo"
+                required
+                autocomplete="name"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="email">E-mail</label>
+              <input
+                id="email"
+                type="email"
+                name="email"
+                placeholder="seu@email.com"
+                required
+                autocomplete="email"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="mensagem">Mensagem</label>
+              <textarea
+                id="mensagem"
+                name="mensagem"
+                rows="5"
+                placeholder="Conta um pouco sobre o projeto ou oportunidade..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn-enviar">Enviar mensagem</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>&copy; 2026 — Italo Kaiq</p>
+    </footer>
+
+    <script src="./index.js"></script>
+  </body>
+</html>
